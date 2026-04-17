@@ -1,0 +1,77 @@
+/*
+
+filename: [lab04.css]
+
+author: [Sheng Meng]
+
+created: [8/4/2026]
+
+last modified: [12/4/2026]
+
+description: [lab04.html's CSS file]
+
+*/
+hr {
+    border: 2px solid #000000d0;
+}
+
+h1 { 
+    color: purple; 
+    font-size: 2em; 
+    font-weight: bold; }
+
+* { font-family: calibri, sans-serif; color: #2f4f4f; }
+
+h2 { 
+    color: #008080; 
+    font-style: bold; 
+}
+
+aside, footer { font-style: italic; }
+
+table, thead, tbody, tfoot, tr, th, td { border : 1px solid black; }
+
+h1,h2,h3 { font-family: Arial, sans-serif; }
+
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+#images {
+         text-align : center; 
+}
+#heading {color : red; }
+
+.special {
+          color: darkorange;
+          font-weight:bold;
+         }
+.table {
+          text-align: right;
+         }  
+a {
+    color: #007BFF;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+nav a {
+          text-decoration: none;
+          padding:0.2em 0.6em;
+          border: 4px solid #ccc;
+         } 
+
+ol ul {
+  list-style-type: square;
+}
+
+aside:hover {
+    display: none;
+}
+    
+nav a:hover {
+    background-color: lightblue;
+    border-color: darkblue;
+}
